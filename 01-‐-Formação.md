@@ -29,6 +29,7 @@ Associado a [Load-Balancer](https://github.com/Wanderson304/GSTI-Redes/wiki/Load
 [Redirect http to https on Nginx](https://www.youtube.com/watch?v=McMHKgo6X4o) - [[DIRECIONAMENTO HTTP TO HTTPS]]<br>
 [Nginx Reverse proxy | HTTP and HTTPS | SSL/TLS](https://www.youtube.com/watch?v=obt_YFJyH9Q) - [[INSTALAR SSL]]<br>
 [How to Add SSL Encryption to Web Apps Using the Nginx Reverse Proxy](https://www.youtube.com/watch?v=wQcSql62zRo) - [[INSTALAR SSL]]<br>
+[Nginx Proxy Manager FACIL - Docker](https://www.youtube.com/watch?v=ibhVXXVjt5A&t=644s) <br>
 
 _Outros_
 
