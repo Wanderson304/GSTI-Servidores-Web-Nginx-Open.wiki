@@ -5,3 +5,4 @@
 [Nginx Proxy Manager - Como mapear domínios para hosts externos ou serviços em containers](https://www.youtube.com/watch?v=cCkw-ue8Iko&t=181s) <br>
 [NginX Proxy Manager on Docker | Complete Tutorial for Reverse Proxy Setup](https://i.ytimg.com/an_webp/19fHYcZHzZQ/mqdefault_6s.webp?du=3000&sqp=CIiaya4G&rs=AOn4CLB6UQ2knTjcRWp2z-zWP1BGKxQGkA) <br>
 [Nginx - Windows - Como configurar proxy reverso no Nginx no Windows 10](https://www.youtube.com/watch?v=GC1v9BjjYJs)<br>
+[Configure a Docker Nginx Reverse Proxy Image and Container](https://www.youtube.com/watch?v=ZmH1L1QeNHk) <br>
