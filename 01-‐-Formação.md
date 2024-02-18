@@ -1,14 +1,5 @@
 **Formação**
 
-[Doc Nginx](http://nginx.org/en/docs/) <br>
-[Doc Admin guide](https://docs.nginx.com/nginx/admin-guide/) <br>
-[Doc  Instalação e configuração do NGINX](https://access.redhat.com/documentation/pt-br/red_hat_enterprise_linux/8/html/deploying_different_types_of_servers/setting-up-and-configuring-nginx_deploying-different-types-of-servers) - [[Red Hat]]<br>
-[Doc tutorial - Habilitar HTTPS no Nginx](https://techexpert.tips/pt-br/nginx-pt-br/habilitar-https-no-nginx/) <br>
-[Doc vários tutoriais](https://techexpert.tips/category/nginx/) <br/>
-[Doc Canal Youtube Oficial nginx](https://www.youtube.com/@nginx_official) - [[Canal Youtube Oficial]]<br>
-
-[Ginx Proxy Manager](https://nginxproxymanager.com/)<br>
-[Doc Proxy Manager](https://nginxproxymanager.com/guide/#project-goal) <br>
 
 0.1 - [Curso de NGinx com NodeJS, PHP](https://www.youtube.com/playlist?list=PLug1HuSfQI04_KZrm0GrTYN1GMyjvJSTy) <br>
 0.1 - [Budibase: configurando nginx para domínio próprio e certificado SSL](https://www.youtube.com/watch?v=AGb7etU7e00&t=290s) - [[TOP]]<br>
