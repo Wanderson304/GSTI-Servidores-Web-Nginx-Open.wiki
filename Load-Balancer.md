@@ -1,1 +1,1 @@
-**[Load Balancer](https://docs.nginx.com/nginx/admin-guide/load-balancer/)**
+**Load Balancer**
