@@ -1,10 +1,11 @@
 **Formação**
 
-
-0.1 - [Curso de NGinx com NodeJS, PHP](https://www.youtube.com/playlist?list=PLug1HuSfQI04_KZrm0GrTYN1GMyjvJSTy) <br>
+0.1 - [Curso de NGinx com NodeJS, PHP](https://www.youtube.com/playlist?list=PLug1HuSfQI04_KZrm0GrTYN1GMyjvJSTy) - ...<br>
 0.1 - [Budibase: configurando nginx para domínio próprio e certificado SSL](https://www.youtube.com/watch?v=AGb7etU7e00&t=290s) - [[TOP]]<br>
 0.1 - [Nginx: do básico ao Load Balancer I](https://www.youtube.com/watch?v=pPlcC5hDMCs) - OK <br>
 0.2 - [Nginx: do básico ao Load Balancer II](https://www.youtube.com/watch?v=bFZurhL14LA) - OK <br>
+1.1 - [Do zero ao proxy reverso e load balancer com NGINX](https://www.youtube.com/watch?v=M9TwcTb5nFk) <br>
+1.2 - [Nginx Proxy Manager - Como mapear domínios para hosts externos ou serviços em containers](https://www.youtube.com/watch?v=cCkw-ue8Iko) <br>
 2.0 - [NGINX, um poderoso seriço HTTP/HTTPS e Proxy reverso](https://www.youtube.com/watch?v=JAFFkDKvZlo) - OK <br>
 3.0 - [NGINX Official Tutorials](https://www.youtube.com/playlist?list=PLGz_X9w9raXf748bzuGOV6XJv7q3wLxhZ) <br>
 3.1 - [NGINX: Load Balancer, WebServer, Proxy Reverso, SSL e muito mais](https://www.youtube.com/watch?v=NJ64oO154Zk) <br>
@@ -51,9 +52,6 @@ _Outros_
 [NGINX: Servidor Web, Proxy Reverso e API Gateway | Hipsters.Talks](https://www.youtube.com/watch?v=I4oydqod7j0&t=35s) <br>
 [Deploy Web App with Docker, Nginx and SSL (HTTPS)](https://www.youtube.com/watch?v=zJPlyjfV4C0) <br>
 [Nginx Proxy Manager FACIL - Como fazer a instalação e configuração usando o Docker](https://www.youtube.com/watch?v=ibhVXXVjt5A) <br>
-
-[Do zero ao proxy reverso e load balancer com NGINX](https://www.youtube.com/watch?v=M9TwcTb5nFk) <br>
-[Nginx Proxy Manager - Como mapear domínios para hosts externos ou serviços em containers](https://www.youtube.com/watch?v=cCkw-ue8Iko) <br>
 [Complete NGINX Training | NGINX WebServer](https://www.youtube.com/watch?v=NwijBVfiK_o) - [[TOP]] <br>
 
 [Como configurar múltiplos Nginx em um servidor?](https://pt.stackoverflow.com/questions/157877/como-configurar-m%c3%baltiplos-nginx-em-um-servidor) <br>
