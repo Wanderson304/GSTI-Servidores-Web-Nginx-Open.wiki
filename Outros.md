@@ -7,5 +7,5 @@
 
 **Comandos**
 
-Recarregar NGINX sem reiniciar os serviços <br>
+Recarregar configurações do NGINX sem reiniciar os serviços <br>
 _sudo /etc/init.d/nginx reload_ <br>
