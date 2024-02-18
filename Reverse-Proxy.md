@@ -5,6 +5,7 @@
 Associado a [Gestao da Seguranca da Informacao/Proxy](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/Proxy)
 
 [Configurando aplicação NODEJS com proxy reverso NGINX - DigitalOcean & Nodejs](https://www.youtube.com/watch?v=F_vlNcG1nXI&pp=ygUbbmdpbnggcHJveHkgcmV2ZXJzbyBub2RlIGpz) <br>
+[NGinx + NodeJS + Docker - Aprenda a Configurar da forma certa!](https://www.youtube.com/watch?v=Sa74-4ExZ4Q&t=13s) <br>
 [Nginx Proxy Manager - Como mapear domínios para hosts externos ou serviços em containers](https://www.youtube.com/watch?v=cCkw-ue8Iko&t=181s) <br>
 [NginX Proxy Manager on Docker | Complete Tutorial for Reverse Proxy Setup](https://i.ytimg.com/an_webp/19fHYcZHzZQ/mqdefault_6s.webp?du=3000&sqp=CIiaya4G&rs=AOn4CLB6UQ2knTjcRWp2z-zWP1BGKxQGkA) <br>
 [Nginx - Windows - Como configurar proxy reverso no Nginx no Windows 10](https://www.youtube.com/watch?v=GC1v9BjjYJs)<br>
