@@ -7,5 +7,5 @@
 [Doc vários tutoriais](https://techexpert.tips/category/nginx/) <br/>
 [Doc Canal Youtube Oficial nginx](https://www.youtube.com/@nginx_official) - [[Canal Youtube Oficial]]<br>
 
-[Ginx Proxy Manager](https://nginxproxymanager.com/)<br>
+[Nginx Proxy Manager](https://nginxproxymanager.com/)<br>
 [Doc Proxy Manager](https://nginxproxymanager.com/guide/#project-goal) <br>
