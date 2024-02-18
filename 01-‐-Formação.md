@@ -1,5 +1,7 @@
 **Formação**
 
+Associado a [Nginx Proxy Manager]() - Falta linkar <br>
+
 0.1 - [Nginx: do básico ao Load Balancer I](https://www.youtube.com/watch?v=pPlcC5hDMCs) - Aula 01 - ... <br>
 0.1 - [Nginx: do básico ao Load Balancer II](https://www.youtube.com/watch?v=bFZurhL14LA) <br>
 1.1 - [Do zero ao proxy reverso e load balancer com NGINX](https://www.youtube.com/watch?v=M9TwcTb5nFk) <br>
