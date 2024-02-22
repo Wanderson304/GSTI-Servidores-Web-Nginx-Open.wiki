@@ -33,13 +33,6 @@ Associado a [Load-Balancer](https://github.com/Wanderson304/GSTI-Redes/wiki/Load
 
 _Outros_
 
-[**Como instalar o Nginx no CentOS 8**](https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-centos-8-pt) - [[TOP]]<br>
-[**Como desinstalar o Nginx do CentOS 8**](https://fedingo.com/how-to-uninstall-nginx-in-centos/) - [[TOP]]<br>
-
-[**Como instalar o Nginx no Oracle Linux 8**](https://docs.oracle.com/pt-br/learn/oracle-linux-nginx/#before-you-begin) - [[TOP]] <br>
-[**Como desinstalar o Nginx do Oracle Linux 8**](https://linux-packages.com/oracle-linux-8/package/nginxx86-64) - [[TOP]] <br>
-
-
 [NGINX Rewrite and Redirect](https://www.youtube.com/watch?v=9AGd9hnUnAg) <br> 
 [Como instalar o Nginx no Ubuntu](https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-ubuntu-18-04) <br>
 [Desinstale o Nginx Ubuntu](https://smartworldclub.net/11703839-uninstall-nginx-ubuntu) <br>
