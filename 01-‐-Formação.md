@@ -17,7 +17,8 @@ Associado a [Nginx Proxy Manager]() - Falta linkar <br>
 3 - [NGINX: Servidor Web, Proxy Reverso e API Gateway | Hipsters.Talks](https://www.youtube.com/watch?v=I4oydqod7j0) <br>
 
 Associado a [Load balancer](https://github.com/Wanderson304/Linux-CentOS/wiki/Load-balancer) - Linux-CentOS <br>
-Associado a [Load-Balancer](https://github.com/Wanderson304/GSTI-Redes/wiki/Load-Balance) - GSTI-Redes
+Associado a [Load-Balancer](https://github.com/Wanderson304/GSTI-Redes/wiki/Load-Balance) - GSTI-Redes <br>
+Associado a [Seguranca da Informacao/Proxy](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/Proxy) <br>
 
 **_Certificado SSL_**
 
