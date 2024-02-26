@@ -1,5 +1,6 @@
 **Outros**
 
+[6 principais ferramentas GUI para gerenciar ambientes Docker](https://karthi-net.medium.com/top-6-gui-tools-for-managing-docker-environments-ee2d69ba5a4f) - [[TOP]]<br>
 [Configurador gráfico NGINX](https://www.digitalocean.com/community/tools/nginx) <br>
 [NGINX Rewrite and Redirect](https://www.youtube.com/watch?v=9AGd9hnUnAg) <br> 
 [Como instalar o Nginx no Ubuntu](https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-ubuntu-18-04) <br>
