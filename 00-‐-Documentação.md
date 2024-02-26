@@ -1,7 +1,7 @@
 **Documentação**
 
 [Site Oficial](https://www.nginx.com/) <br>
-[Guia tecnico do NGINX](https://www.nginx.com/resources/wiki/start/) - [[MUITA INFORMAÇÃO]]<br>
+[Guia tecnico do NGINX](https://www.nginx.com/resources/wiki/start/) - [[MUITA INFORMAÇÃO/EXEMPLOS]]<br>
 
 [DOC OFICIAL](https://docs.nginx.com/) - [[Enterpise]]<br>
 [Doc Nginx ](http://nginx.org/en/docs/) - [[Comunidade]] <br>
