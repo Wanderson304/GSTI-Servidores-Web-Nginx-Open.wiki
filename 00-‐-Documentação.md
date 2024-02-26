@@ -3,7 +3,6 @@
 [Site Oficial](https://www.nginx.com/) <br>
 [Guia tecnico do NGINX](https://www.nginx.com/resources/wiki/start/) - [[MUITA INFORMAÇÃO/EXEMPLOS]]<br>
 
-[DOC OFICIAL](https://docs.nginx.com/) - [[Enterpise]]<br>
 [Doc Nginx ](http://nginx.org/en/docs/) - [[Comunidade]] <br>
 [Doc Admin guide](https://docs.nginx.com/nginx/admin-guide/) <br>
 [Doc  Instalação e configuração do NGINX](https://access.redhat.com/documentation/pt-br/red_hat_enterprise_linux/8/html/deploying_different_types_of_servers/setting-up-and-configuring-nginx_deploying-different-types-of-servers) - [[Red Hat]]<br>
