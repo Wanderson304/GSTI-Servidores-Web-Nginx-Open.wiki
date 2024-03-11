@@ -1,5 +1,8 @@
 **Instalação**
 
+[Doc instalação](https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-nginx-plus/) <br>
+[Doc instalação Demo](https://docs.nginx.com/nginx/deployment-guides/setting-up-nginx-demo-environment/) <br>
+
 [Instalação no centsOS 8](https://linuxhint.com/install_nginx_centos8/) - [[Instalação limpa]] <br>
 
 [**Como instalar o Nginx no CentOS 8**](https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-centos-8-pt) - [[TOP]]<br>
