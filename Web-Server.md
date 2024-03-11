@@ -6,6 +6,9 @@
 
 **Diretivas**
 
+[Doc diretivas]() <br>
+[Doc Lista de diretivas](https://nginx.org/en/docs/http/ngx_http_proxy_module.html#proxy_bind) <br>
+
 [A Regular Expression Tester for NGINX and NGINX Plus](https://www.nginx.com/blog/regular-expression-tester-nginx/) <br>
 [Diretivas do Nginx](https://medium.com/@valdeirpsr/s%C3%A9rie-nginx-3-conhe%C3%A7a-as-diretivas-do-nginx-1abebd4b3da) <br>
 [NGINX Rewrite Rules](https://reulison.com.br/nginx-rewrite-rules/) <br>
