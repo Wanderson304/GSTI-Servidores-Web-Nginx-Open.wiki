@@ -12,3 +12,4 @@
 
 [Nginx Proxy Manager](https://nginxproxymanager.com/)<br>
 [Doc Proxy Manager](https://nginxproxymanager.com/guide/#project-goal) <br>
+[Livros](https://nginx.org/en/books.html) <br>
