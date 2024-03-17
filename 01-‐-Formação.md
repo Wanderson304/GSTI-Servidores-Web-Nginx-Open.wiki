@@ -4,8 +4,8 @@ Associado a [Nginx Proxy Manager]() - Falta linkar <br>
 
 0.1 - [Nginx: do básico ao Load Balancer I](https://www.youtube.com/watch?v=pPlcC5hDMCs) - OK  [[Aula completa TOP]]<br>
 0.1 - [Nginx: do básico ao Load Balancer II](https://www.youtube.com/watch?v=bFZurhL14LA) - [[MUITO TOP]] - OK <br>
-1.1 - [Do zero ao proxy reverso e load balancer com NGINX](https://www.youtube.com/watch?v=M9TwcTb5nFk)  -00:55:00 <br>
-1.2 - [Curso de NGinx com NodeJS, PHP](https://www.youtube.com/playlist?list=PLug1HuSfQI04_KZrm0GrTYN1GMyjvJSTy) <br>
+1.1 - [Do zero ao proxy reverso e load balancer com NGINX](https://www.youtube.com/watch?v=M9TwcTb5nFk) - OK <br>
+1.2 - [Curso de NGinx com NodeJS, PHP](https://www.youtube.com/playlist?list=PLug1HuSfQI04_KZrm0GrTYN1GMyjvJSTy) - ... <br>
 1.3 - [Budibase: configurando nginx para domínio próprio e certificado SSL](https://www.youtube.com/watch?v=AGb7etU7e00&t=290s) - [[TOP]]<br>
 
 1.4 - [Nginx Proxy Manager - Como mapear domínios para hosts externos ou serviços em containers](https://www.youtube.com/watch?v=cCkw-ue8Iko) <br>
