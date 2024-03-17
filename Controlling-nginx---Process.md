@@ -1,6 +1,7 @@
 **Controlling nginx**
 
 [Doc Controlling nginx](https://nginx.org/en/docs/control.html) <br>
+[Guia do iniciante](https://nginx.org/en/docs/beginners_guide.html) <br>
 
 **Comandos**
 
