@@ -1,7 +1,7 @@
 **Comandos do dia a dia**
 
 [Doc Controlling NGINX Processes at Runtime](https://docs.nginx.com/nginx/admin-guide/basic-functionality/runtime-control/) <br>
-[Guia do iniciante processos](https://nginx.org/en/docs/beginners_guide.html) <br>
+[Guia do iniciante processos](https://nginx.org/en/docs/beginners_guide.html) - Stop e Start <br>
 
 Validar se as configurações do Nginx estão OK <br>
 _nginx -t_
