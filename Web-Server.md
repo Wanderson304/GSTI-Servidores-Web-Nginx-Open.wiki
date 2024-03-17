@@ -14,6 +14,10 @@
 [NGINX Rewrite Rules](https://reulison.com.br/nginx-rewrite-rules/) <br>
 [How to Set Regular Expression in Nginx Location Blocks](https://www.linuxcapable.com/how-to-set-regular-expression-in-nginx-location-blocks/) <br>
 
+**Virtual server**
+
+[How nginx processes a request](https://nginx.org/en/docs/http/request_processing.html) <br>
+
 **Outros**
 
 [????]() <br>
