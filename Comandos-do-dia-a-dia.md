@@ -1,5 +1,7 @@
 **Comandos do dia a dia**
 
+[Doc Controlling NGINX Processes at Runtime](https://docs.nginx.com/nginx/admin-guide/basic-functionality/runtime-control/) <br>
+
 Validar se as configurações do Nginx estão OK <br>
 _nginx -t_
 
