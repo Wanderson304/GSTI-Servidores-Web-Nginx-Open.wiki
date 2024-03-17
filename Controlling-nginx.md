@@ -4,5 +4,5 @@
 
 **Comandos**
 
-Exibir todos os processos/PID usados peplo Ngnx: <br>
+Exibir todos os PID/processos usados peplo Ngnx: <br>
 _ps axw -o pid,ppid,user,%cpu,vsz,wchan,command | egrep '(nginx|PID)'_
