@@ -1,7 +1,5 @@
 **Formação**
 
-Associado a [Nginx Proxy Manager]() - Falta linkar <br>
-
 0.1 - [Nginx: do básico ao Load Balancer I](https://www.youtube.com/watch?v=pPlcC5hDMCs) - OK  [[Aula completa TOP]]<br>
 0.1 - [Nginx: do básico ao Load Balancer II](https://www.youtube.com/watch?v=bFZurhL14LA) - [[MUITO TOP]] - OK <br>
 1.1 - [Do zero ao proxy reverso e load balancer com NGINX](https://www.youtube.com/watch?v=M9TwcTb5nFk) - OK <br>
@@ -19,6 +17,7 @@ Associado a [Nginx Proxy Manager]() - Falta linkar <br>
 Associado a [Load balancer](https://github.com/Wanderson304/Linux-CentOS/wiki/Load-balancer) - Linux-CentOS <br>
 Associado a [Load-Balancer](https://github.com/Wanderson304/GSTI-Redes/wiki/Load-Balance) - GSTI-Redes <br>
 Associado a [Seguranca da Informacao/Proxy](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/Proxy) <br>
+Associado a [Nginx Proxy Manager](https://github.com/Wanderson304/GSTI-Servidores-Web-Nginx-Open/wiki/Nginx-Proxy-Manager) <br>
 
 
 _Configurações_
