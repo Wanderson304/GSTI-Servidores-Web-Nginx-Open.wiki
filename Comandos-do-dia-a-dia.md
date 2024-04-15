@@ -6,11 +6,12 @@
 Validar se as configurações do Nginx estão OK <br>
 _nginx -t_
 
-Aplicar configurações sem precisar reiniciar os serviços: <br>
+_reload - recarregando o arquivo de configuração sem precisar restartar ou desligar_ <br>
+_stop - desligamento rápido_ <br>
+_quit - desligamento normal_ <br>
+_reopen - reabrindo os arquivos de log_ <br>
 
-_/etc/init.d/nginx reload_ <br>
-_nginx -s reload_ <br>
-_nginx -reload_
+Exemplo: nginx -s reload <br>
 
 Exibir todos os processos nginx em execução: <br>
 
