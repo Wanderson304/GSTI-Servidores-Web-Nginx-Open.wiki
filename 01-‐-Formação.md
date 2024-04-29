@@ -1,6 +1,6 @@
 **Formação**
 
-0.1 - [Nginx: do básico ao Load Balancer I](https://www.youtube.com/watch?v=pPlcC5hDMCs) - OK  [[Aula completa TOP]]<br>
+0.1 - [Nginx: do básico ao Load Balancer I](https://www.youtube.com/watch?v=pPlcC5hDMCs) - [[Aula completa TOP]] - OK <br>
 0.1 - [Nginx: do básico ao Load Balancer II](https://www.youtube.com/watch?v=bFZurhL14LA) - [[MUITO TOP]] - OK <br>
 1.1 - [Do zero ao proxy reverso e load balancer com NGINX](https://www.youtube.com/watch?v=M9TwcTb5nFk) - OK <br>
 1.2 - [Curso de NGinx com NodeJS, PHP](https://www.youtube.com/watch?v=XAzUC8RIsRs&list=PLug1HuSfQI04_KZrm0GrTYN1GMyjvJSTy) - Aula 4 - 00:00:00 <br>
