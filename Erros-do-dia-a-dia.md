@@ -8,4 +8,4 @@ Erros do dia a dia
 [Erros comuns de sintax do Nginx](https://www.digitalocean.com/community/tutorials/common-nginx-syntax-errors) <br>
 [Erros comuns de conexão do Nginx](https://www.digitalocean.com/community/tutorials/common-nginx-connection-errors) <br>
 [502 Bad Request](https://serverfault.com/questions/819423/reverse-proxy-nginx-bad-gateway) <br>
-[nginx: [emerg] "http" directive is not allowed here in /etc/nginx/](https://stackoverflow.com/questions/41766195/nginx-emerg-server-directive-is-not-allowed-here) - [[ linha de prox pass estar fora do bloco locate <br>
+[nginx: [emerg] "http" directive is not allowed here in /etc/nginx/](https://stackoverflow.com/questions/41766195/nginx-emerg-server-directive-is-not-allowed-here) - [[ linha de prox pass estar fora do bloco locate]] <br>
