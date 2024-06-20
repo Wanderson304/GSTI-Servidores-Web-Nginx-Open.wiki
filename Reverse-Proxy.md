@@ -2,6 +2,7 @@
 
 [Doc Reverse Proxy](https://docs.nginx.com/nginx/admin-guide/web-server/reverse-proxy/) <br>
 
+Associado a [Diretivas](https://github.com/Wanderson304/GSTI-Servidores-Web-Nginx-Open/wiki/Diretivas) <br>
 Associado a [Gestao da Seguranca da Informacao/Proxy](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/Proxy)
 
 [Configurando aplicação NODEJS com proxy reverso NGINX - DigitalOcean & Nodejs](https://www.youtube.com/watch?v=F_vlNcG1nXI&pp=ygUbbmdpbnggcHJveHkgcmV2ZXJzbyBub2RlIGpz) <br>
