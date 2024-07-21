@@ -8,6 +8,7 @@
 
 1.4 - [Nginx Proxy Manager - Como mapear domínios para hosts externos ou serviços em containers](https://www.youtube.com/watch?v=cCkw-ue8Iko) <br>
 2.0 - [NGINX, um poderoso seriço HTTP/HTTPS e Proxy reverso](https://www.youtube.com/watch?v=JAFFkDKvZlo) - OK <br>
+2.0 - [NGINX Seguro: configuração e proteção de serviços Web](https://www.youtube.com/watch?v=psunHk5kWvQ) <br>
 3.0 - [NGINX Official Tutorials](https://www.youtube.com/playlist?list=PLGz_X9w9raXf748bzuGOV6XJv7q3wLxhZ) <br>
 3.1 - [NGINX: Load Balancer, WebServer, Proxy Reverso, SSL e muito mais](https://www.youtube.com/watch?v=NJ64oO154Zk) <br>
 1 - [Nginx 2019 - Beginner to Advanced](https://www.udemy.com/course/nginx-beginner-to-advanced/) <br>
