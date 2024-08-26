@@ -8,6 +8,7 @@
 [Como configurar o NGINX para usar certificados SSL/TLS no Ubuntu](https://medium.com/vacatronics/como-configurar-o-nginx-para-usar-certificados-ssl-tls-no-ubuntu-5dc993e08085) <br>
 [Como instalar um certificado SSL no Nginx para Ubuntu](https://brhost.io/sys/knowledgebase/20/Como-instalar-um-certificado-SSL-no-Nginx-para-Ubuntu.html) <br>
 
+[configurando nginx para domínio próprio e certificado SSL](https://www.youtube.com/watch?v=AGb7etU7e00&t=290s) <br>
 [NGINX Rewrite and Redirect](https://www.youtube.com/watch?v=9AGd9hnUnAg) - [[DIRECIONAMENTO DE URL]]<br>
 [Redirect http to https on Nginx](https://www.youtube.com/watch?v=McMHKgo6X4o) - [[DIRECIONAMENTO HTTP TO HTTPS]]<br>
 [Nginx Reverse proxy | HTTP and HTTPS | SSL/TLS](https://www.youtube.com/watch?v=obt_YFJyH9Q) - [[INSTALAR SSL]]<br>
