@@ -27,6 +27,7 @@ _Configurações_
 [NGINX - Entendendo o arquivo principal **nginx.conf** e **criando Proxy Reverso** ](https://www.linkedin.com/pulse/nginx-entendendo-alguns-recursos-dessa-ferramenta-izabel-rodrigues/?originalSubdomain=pt) - [[TOP DE MAIS]]<br>
 [Como criar proxy reverso na prática com NGINX e Ingress Controller no Kubernetes](https://www.youtube.com/watch?v=5YOEIV-xPdc) <br>
 [Redirect http to https on Nginx](https://www.youtube.com/watch?v=McMHKgo6X4o) - [[DIRECIONAMENTO HTTP TO HTTPS]]<br>
+[Controlling nginx](https://nginx.org/en/docs/control.html) <br>
 
 _Projetos_
 
