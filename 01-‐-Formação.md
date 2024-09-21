@@ -5,7 +5,7 @@
 1.1 - [Do zero ao proxy reverso e load balancer com NGINX](https://www.youtube.com/watch?v=M9TwcTb5nFk) - OK <br>
 1.2 - [Curso de NGinx com NodeJS, PHP](https://www.youtube.com/watch?v=XAzUC8RIsRs&list=PLug1HuSfQI04_KZrm0GrTYN1GMyjvJSTy) - OK - [[Curso Base]] <br>
 1.3 - [Budibase: configurando nginx para domínio próprio e certificado SSL](https://www.youtube.com/watch?v=AGb7etU7e00&t=290s) - OK -  [[TOP]]<br>
-1.3 - [Servidor Web Nginx](https://www.youtube.com/watch?v=-8heOwB80F4&list=PLFajyb7NamFC5OXB2v5HTknWA_72pIa_Q) - ... <br>
+1.3 - [Servidor Web Nginx](https://www.youtube.com/watch?v=-8heOwB80F4&list=PLFajyb7NamFC5OXB2v5HTknWA_72pIa_Q) - Aula 01 - ... <br>
 
 1.4 - [Nginx Proxy Manager - Como mapear domínios para hosts externos ou serviços em containers](https://www.youtube.com/watch?v=cCkw-ue8Iko) <br>
 2.0 - [NGINX, um poderoso seriço HTTP/HTTPS e Proxy reverso](https://www.youtube.com/watch?v=JAFFkDKvZlo) - OK <br>
