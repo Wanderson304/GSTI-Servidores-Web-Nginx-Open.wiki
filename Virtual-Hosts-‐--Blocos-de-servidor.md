@@ -1,5 +1,7 @@
 Blocos de servidor
 
+[Como o Nginx processa as solicitações de blocos](https://www.digitalocean.com/community/tutorials/understanding-nginx-server-and-location-block-selection-algorithms-pt) <br>
+
 [How To Set Up Nginx Server Blocks (Virtual Hosts) on Ubuntu 16.04](https://www.digitalocean.com/community/tutorials/how-to-set-up-nginx-server-blocks-virtual-hosts-on-ubuntu-16-04) - [[Ubuntu]] <br>
 [How To Set Up Nginx Server Blocks on CentOS 7](https://www.digitalocean.com/community/tutorials/how-to-set-up-nginx-server-blocks-on-centos-7)  - [[CentOS]]<br>
 
