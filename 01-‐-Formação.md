@@ -16,6 +16,7 @@
 2 - [Linux Web Server/Web Application Load Balancing using Nginx](https://www.udemy.com/course/linux-nginx-load-balance/) <br>
 3 - [NGINX: Servidor Web, Proxy Reverso e API Gateway | Hipsters.Talks](https://www.youtube.com/watch?v=I4oydqod7j0) <br>
 4 - [Do zero ao proxy reverso e load balancer com NGINX](https://www.youtube.com/watch?v=M9TwcTb5nFk) <br>
+5 - [Curso - NGINX Seguro: configuração e proteção de serviços Web](https://www.youtube.com/watch?v=psunHk5kWvQ) <br>
 
 Associado a [Load balancer](https://github.com/Wanderson304/Linux-CentOS/wiki/Load-balancer) - Linux-CentOS <br>
 Associado a [Load-Balancer](https://github.com/Wanderson304/GSTI-Redes/wiki/Load-Balance) - GSTI-Redes <br>
