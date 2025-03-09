@@ -12,3 +12,8 @@ Associado a [Gestao da Seguranca da Informacao/Proxy](https://github.com/Wanders
 [Nginx - Windows - Como configurar proxy reverso no Nginx no Windows 10](https://www.youtube.com/watch?v=GC1v9BjjYJs)<br>
 [Configure a Docker Nginx Reverse Proxy Image and Container](https://www.youtube.com/watch?v=ZmH1L1QeNHk) <br>
 [Do zero ao proxy reverso e load balancer com NGINX](https://www.youtube.com/watch?v=M9TwcTb5nFk) <br>
+
+[Configurando um proxy reverso com Nginx no CentOS 9](https://reintech.io/blog/setting-up-reverse-proxy-nginx-centos-9) <br>
+[Como Configurar Proxy Reverso Nginx em 2025](https://www.hostinger.com.br/tutoriais/proxy-reverso-nginx) <br>
+[Parte 2.2 - Instale o Nginx e configure-o como um servidor proxy reverso](https://learn.microsoft.com/pt-br/troubleshoot/developer/webapps/aspnetcore/practice-troubleshoot-linux/2-2-install-nginx-configure-it-reverse-proxy) <br>
+
