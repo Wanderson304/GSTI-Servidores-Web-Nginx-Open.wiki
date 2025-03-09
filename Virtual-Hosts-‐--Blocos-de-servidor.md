@@ -9,4 +9,5 @@ Blocos de servidor
 [Como configurar múltiplos Nginx em um servidor?](https://pt.stackoverflow.com/questions/157877/como-configurar-m%c3%baltiplos-nginx-em-um-servidor) <br>
 [Nginx :: Configurando proxy reverso para multiplos servers baseados no dominio](https://www.nanoshots.com.br/2018/01/nginx-configurando-proxy-reverso-para.html) <br>
 [Como criar Virtual Hosts com Nginx](https://www.seguro.targethost.com.br/knowledgebase/137/Como-criar-Virtual-Hosts-com-Nginx.html) <br>
+[Como instalar o Nginx e configurar Bloco de servidor no CentOS 9](https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-rocky-linux-9) <br>
 
