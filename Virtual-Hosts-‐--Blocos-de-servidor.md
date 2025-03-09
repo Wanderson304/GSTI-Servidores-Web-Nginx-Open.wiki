@@ -11,3 +11,25 @@ Blocos de servidor
 [Como criar Virtual Hosts com Nginx](https://www.seguro.targethost.com.br/knowledgebase/137/Como-criar-Virtual-Hosts-com-Nginx.html) <br>
 [Como instalar o Nginx e configurar Bloco de servidor no CentOS 9](https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-rocky-linux-9) <br>
 
+**Outros**
+
+Cada bloco é um domínio configurado. Para cada bloco você precisa associaria uma porta.
+
+Aqui um exemplo de um servidor que reponde em dois domínios/dois blocos.
+
+Dominio contactpoint.com na porta 80
+
+![image](https://github.com/user-attachments/assets/25308189-d09c-4092-8735-f9b8ccc2ef91)
+
+Dominio bradesco.com na porta 81
+
+![image](https://github.com/user-attachments/assets/38fb5502-1d25-41b0-847c-a013c7e8406a)
+
+
+
+
+
+
+
+
+
